@@ -2,7 +2,7 @@ As with most other items, you should try and follow some conventions for your yo
 
 ## AI Types
 Ideally, you should only ever be using AI 99 for your yoyo projectiles, as this is what nearly any mod that does anything with yoyos would check.  
-Without this crucial identifier, there really isn't a way to detect if a projectile is a yoyo or not.
+Without this crucial identifier, there really isn't a way to detect if a projectile is a yoyo or not.  
 With all yoyo items, you should also by default just be adding them to vanilla's yoyo item set.
 ```csharp
         public override void SetStaticDefaults()
