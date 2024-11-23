@@ -11,3 +11,4 @@
         public bool ringSlot2 = false;
         public bool trickSlot = false;
 ```
+It should be obvious which one to use, so just set one of those to true in your accessory `UpdateAccessory` method.
