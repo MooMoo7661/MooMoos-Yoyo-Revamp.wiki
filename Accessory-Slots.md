@@ -11,4 +11,8 @@
         public bool ringSlot2 = false;
         public bool trickSlot = false;
 ```
-It should be obvious which one to use, so just set one of those to true in your accessory `UpdateAccessory` method.
+It should be obvious which one to use, so just set one of those to true in your accessory `UpdateAccessory` method.  
+
+## Making your Accessories Work
+You may notice that you can't put your accessories in the yoyo bag slots, since they check either of 2 things to be true.  
+One thing you can do is just add your item to the proper bool set.  
