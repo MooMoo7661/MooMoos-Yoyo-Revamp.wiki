@@ -17,7 +17,7 @@ It should be obvious which one to use, so just set one of those to true in your 
 You may notice that you can't put your accessories in the yoyo bag slots, since they check either of 2 things to be true.  
 One thing you can do is just add your item to the proper bool set.  
 [ItemSets.cs](https://github.com/MooMoo7661/MooMoos-Yoyo-Revamp/blob/master/Content/Utility/ItemSets.cs) provides many bool sets to simply just add items to.  
-For example, to add your custom yoyo glove to the proper bool set, you would do this: 
+For example, to add your custom yoyo glove to the proper bool set, you would do this in your item: 
 ```csharp
         public override void SetDefaults()
         {
