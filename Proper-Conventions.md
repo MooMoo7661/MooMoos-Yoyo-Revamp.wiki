@@ -18,3 +18,5 @@ if (ItemID.Sets.Yoyo[item.type] || ContentSamples.ProjectilesByType[item.shoot].
                 AddStatTooltips(item, ref tooltips);
                 ...
 ```
+As you can see, I generally try to check both `ItemID.Sets.Yoyo` and the AI type of the shot projectile.  
+I do this because sometimes modders forget to include their items in vanilla's yoyo set.  
