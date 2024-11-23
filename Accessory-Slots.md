@@ -26,7 +26,7 @@ For example, to add your custom yoyo glove to the proper bool set, you would do 
             CombinationsMod.Content.Utility.ItemSets.YoyoGlove[Type] = true;
         }
 ```
-### Using `Mod_X` types
+### Using Mod_X types
 The mod also provides classes to inherit from, simply just for less code usage when dealing with the options to load/unload items in the config.  
 [ItemLoader.cs](https://github.com/MooMoo7661/MooMoos-Yoyo-Revamp/blob/master/Content/ItemLoader.cs) has the following `Mod_X` types:  
 * ModDrill
