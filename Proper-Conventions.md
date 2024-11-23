@@ -11,5 +11,4 @@ With all yoyo items, you should also by default just be adding them to vanilla's
         }
 ```
 This makes it easy to identify yoyo items and act accordingly.  
-One such example of where this would be useful is in [TooltipModifiers.cs](https://github.com/MooMoo7661/MooMoos-Yoyo-Revamp/blob/master/Content/Global%20Classes/TooltipModifiers.cs#L31-L66)
-```
+One such example of where this would be useful is in [TooltipModifiers.cs](https://github.com/MooMoo7661/MooMoos-Yoyo-Revamp/blob/master/Content/Global%20Classes/TooltipModifiers.cs#L31-L66).
