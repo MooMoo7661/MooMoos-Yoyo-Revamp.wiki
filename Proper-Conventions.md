@@ -16,5 +16,5 @@ One such example of where this would be useful is in [TooltipModifiers.cs](https
 if (ItemID.Sets.Yoyo[item.type] || ContentSamples.ProjectilesByType[item.shoot].aiStyle == 99)
             {
                 AddStatTooltips(item, ref tooltips);
-...
+                ...
 ```
