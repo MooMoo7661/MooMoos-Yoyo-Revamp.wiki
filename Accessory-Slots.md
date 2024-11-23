@@ -33,3 +33,4 @@ The mod also provides classes to inherit from, simply just for less code usage w
 * ModRing
 * ModString
 * ModYoyo
+The only real reason you'd inherit from any of these is to have that easy loading/unloading options associated with the config, but otherwise I strongly recommend to just use the bool sets.
